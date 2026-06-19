@@ -23,4 +23,7 @@ public class A {
     private void metodo2(){
         System.out.println("metodo privado 2 clase A");
     }
+    private void metodo3(){
+        System.out.println("metodo privado 3 clase A");
+    }
 }
